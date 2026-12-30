@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.15.0] - 2026-12-30
+
 ### Added
 - **Spreadsheet adapter: Excel and CSV files (`type: spreadsheet`)** (#525).
   `legacy2mcp init sales.xlsx` (or a `.csv`/`.tsv`) detects the file and writes
