@@ -30,8 +30,8 @@ legacy2mcp inspect --config examples/soap/config.calculator.yaml
 Or with Docker:
 
 ```bash
-docker compose up demo-soap-service -d
-docker compose run --rm legacy2mcp legacy2mcp inspect \
+docker compose -f examples/soap/docker-compose.yml up demo-soap-service -d
+docker compose -f examples/soap/docker-compose.yml run --rm legacy2mcp legacy2mcp inspect \
   --config examples/soap/config.calculator.docker.yaml
 ```
 

@@ -252,3 +252,6 @@ select = ["E4", "E7", "E9", "F", "I"]
 "tests/adapters/soap/test_soap_oauth2.py" = ["I001", "F401", "F541", "F841"]
 "tests/test_webui.py" = ["I001"]
 "tests/test_xsd_to_jsonschema.py" = ["I001"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
